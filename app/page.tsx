@@ -11,7 +11,7 @@ export default function WelcomePage() {
             KADAN.SI
           </h1>
           <p className="text-xl text-gray-700 mb-8">
-            Your AI-Powered Student Loan Calculator
+            Your SI-Powered Student Loan Calculator
           </p>
         </div>
 
@@ -21,7 +21,7 @@ export default function WelcomePage() {
           </h2>
           <p className="text-lg text-gray-700 mb-6 leading-relaxed">
             Get personalized insights into your college costs, expected salary, and loan payoff timeline. 
-            Our AI analyzes your major, location, and financial situation to provide accurate projections.
+            Our SI analyzes your major, location, and financial situation to provide accurate projections.
           </p>
           
           <div className="grid md:grid-cols-3 gap-6 mb-8">
@@ -33,7 +33,7 @@ export default function WelcomePage() {
             <div className="text-center">
               <div className="text-4xl mb-2">💰</div>
               <h3 className="font-semibold mb-2 text-black">Salary Projections</h3>
-              <p className="text-sm text-gray-600">AI-powered career and income forecasting</p>
+              <p className="text-sm text-gray-600">SI-powered career and income forecasting</p>
             </div>
             <div className="text-center">
               <div className="text-4xl mb-2">📊</div>

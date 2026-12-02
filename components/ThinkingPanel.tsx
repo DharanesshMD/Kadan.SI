@@ -114,7 +114,7 @@ export default function ThinkingPanel({ thinking, retryMessage }: ThinkingPanelP
         {/* Live reasoning feed */}
         <div className="rounded-xl bg-gradient-to-br from-blue-50 to-indigo-50 border border-blue-100 p-4">
           <p className="mb-2 text-[11px] font-semibold uppercase tracking-wide text-blue-400">
-            AI reasoning
+            SI reasoning
           </p>
           <div
             ref={feedRef}
@@ -129,7 +129,7 @@ export default function ThinkingPanel({ thinking, retryMessage }: ThinkingPanelP
             {markdown ? (
               <ReactMarkdown components={markdownComponents}>{markdown}</ReactMarkdown>
             ) : (
-              <span className="text-gray-400 animate-pulse">Waiting for the AI to start thinking...</span>
+              <span className="text-gray-400 animate-pulse">Waiting for the SI to start thinking...</span>
             )}
           </div>
         </div>

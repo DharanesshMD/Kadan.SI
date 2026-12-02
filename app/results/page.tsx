@@ -88,7 +88,7 @@ export default function ResultsPage() {
         <div className="text-center">
           <div className="animate-spin rounded-full h-32 w-32 border-b-2 border-blue-600 mx-auto mb-4"></div>
           <h2 className="text-2xl font-semibold text-gray-800 mb-2">Analyzing Your Future...</h2>
-          <p className="text-gray-600">Our AI is crunching the numbers</p>
+          <p className="text-gray-600">Our SI is crunching the numbers</p>
         </div>
       </div>
     );

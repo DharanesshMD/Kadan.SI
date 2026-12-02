@@ -352,7 +352,7 @@ export default function InputPage() {
             {/* Expected Loan Amount */}
             <div>
               <label className="block text-sm font-medium text-gray-700 mb-2">
-                Expected Loan Amount ($) - Leave 0 for AI estimation
+                Expected Loan Amount ($) - Leave 0 for SI estimation
               </label>
               <input
                 type="number"
